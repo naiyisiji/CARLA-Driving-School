@@ -1,0 +1,7 @@
+* -text
+Miniforge3-24.11.3-0-Linux-x86_64.sh binary
+*.whl binary
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README.md text eol=lf
+PART_SHA256SUMS text eol=lf

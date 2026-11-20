@@ -1,0 +1,5 @@
+/artifacts-rootfs.tar.gz
+/artifacts-rootfs.tar.gz.part-*
+/image.tar
+/image.tar.sha256
+__pycache__/

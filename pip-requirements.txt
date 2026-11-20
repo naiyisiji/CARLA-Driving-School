@@ -1,0 +1,7 @@
+ansible==7.3.0
+ansible-core==2.14.3
+carla==0.9.16
+numpy==1.26.4
+pillow==11.3.0
+pygame==2.6.1
+resolvelib==0.8.1
