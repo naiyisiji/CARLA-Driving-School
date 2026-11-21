@@ -4,15 +4,14 @@
 
 ## 中文
 
-仓库提供 Docker 部署脚本、依赖清单、Miniforge 安装器和 Python wheels。CARLA 0.9.16、P01–P04 场景源码和已 Cook 的资源随 [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 的 10 个分卷交付。请使用有权限访问此私有仓库的 GitHub 账号。
+仓库提供 Docker 部署脚本、依赖清单、Miniforge 安装器和 Python wheels。CARLA 0.9.16、P01–P04 场景源码和已 Cook 的资源随 [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 的 10 个分卷交付。仓库和 Release 均可公开访问。
 
 ### 1. 下载部署代码
 
-在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用已安装的 GitHub CLI 克隆仓库。
+在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用 Git 克隆仓库。
 
 ```bash
-gh auth login --hostname github.com --git-protocol https
-gh repo clone naiyisiji/P123-Transfer
+git clone https://github.com/naiyisiji/P123-Transfer.git
 cd P123-Transfer
 ```
 
@@ -25,7 +24,7 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-在 [Release 的 Assets 区](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。
+在 [Release 的 Assets 区](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。如果 CLI 提示登录，先运行 `gh auth login`。
 
 ```bash
 gh release download transfer-20261121-023504 \
@@ -133,15 +132,14 @@ bash collect-results.sh p123-client "$HOME/P123_results"
 
 ## English
 
-This repository provides Docker deployment scripts, dependency manifests, the Miniforge installer, and Python wheels. The 10 assets in [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) contain CARLA 0.9.16, the P01–P04 scenario source, and cooked assets. Sign in with a GitHub account that has access to this private repository.
+This repository provides Docker deployment scripts, dependency manifests, the Miniforge installer, and Python wheels. The 10 assets in [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) contain CARLA 0.9.16, the P01–P04 scenario source, and cooked assets. The repository and release are publicly accessible.
 
 ### 1. Download the deployment code
 
-[Download the code ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip) in a browser, extract it, and open the directory containing `verify_bundle.py`. You can also clone the repository with GitHub CLI.
+[Download the code ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip) in a browser, extract it, and open the directory containing `verify_bundle.py`. You can also clone the repository with Git.
 
 ```bash
-gh auth login --hostname github.com --git-protocol https
-gh repo clone naiyisiji/P123-Transfer
+git clone https://github.com/naiyisiji/P123-Transfer.git
 cd P123-Transfer
 ```
 
@@ -154,7 +152,7 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-In the [release assets](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504), download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` into the parts directory. You can also download all parts with GitHub CLI.
+In the [release assets](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504), download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` into the parts directory. You can also download all parts with GitHub CLI. If the CLI asks you to sign in, run `gh auth login` first.
 
 ```bash
 gh release download transfer-20261121-023504 \
