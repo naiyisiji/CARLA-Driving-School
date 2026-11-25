@@ -1,18 +1,18 @@
-# P123 CARLA P01–P04
+# CARLA Driving School
 
 [中文](#中文) · [English](#english)
 
 ## 中文
 
-仓库提供 Docker 部署脚本、依赖清单、Miniforge 安装器和 Python wheels。CARLA 0.9.16、P01–P04 场景源码和已 Cook 的资源随 [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 的 10 个分卷交付。仓库和 Release 均可公开访问。
+仓库提供 CARLA 驾驶学校 P01–P04 的 Docker 部署脚本、依赖清单、Miniforge 安装器和 Python wheels。CARLA 0.9.16、场景源码和已 Cook 的资源随 [Release `transfer-20261121-023504`](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) 的 10 个分卷交付。仓库和 Release 均可公开访问。
 
 ### 1. 下载部署代码
 
-在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用 Git 克隆仓库。
+在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用 Git 克隆仓库。
 
 ```bash
-git clone https://github.com/naiyisiji/P123-Transfer.git
-cd P123-Transfer
+git clone https://github.com/naiyisiji/CARLA-Driving-School.git
+cd CARLA-Driving-School
 ```
 
 ### 2. 下载、校验并合并归档
@@ -24,11 +24,11 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-在 [Release 的 Assets 区](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。如果 CLI 提示登录，先运行 `gh auth login`。
+在 [Release 的 Assets 区](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。如果 CLI 提示登录，先运行 `gh auth login`。
 
 ```bash
 gh release download transfer-20261121-023504 \
-  --repo naiyisiji/P123-Transfer \
+  --repo naiyisiji/CARLA-Driving-School \
   --pattern 'artifacts-rootfs.tar.gz.part-*' \
   --dir "$PARTS_DIR" --skip-existing
 ```
@@ -132,15 +132,15 @@ bash collect-results.sh p123-client "$HOME/P123_results"
 
 ## English
 
-This repository provides Docker deployment scripts, dependency manifests, the Miniforge installer, and Python wheels. The 10 assets in [Release `transfer-20261121-023504`](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504) contain CARLA 0.9.16, the P01–P04 scenario source, and cooked assets. The repository and release are publicly accessible.
+This repository provides the Docker deployment scripts, dependency manifests, Miniforge installer, and Python wheels for CARLA Driving School P01–P04. The 10 assets in [Release `transfer-20261121-023504`](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) contain CARLA 0.9.16, the scenario source, and cooked assets. The repository and release are publicly accessible.
 
 ### 1. Download the deployment code
 
-[Download the code ZIP](https://github.com/naiyisiji/P123-Transfer/archive/refs/heads/main.zip) in a browser, extract it, and open the directory containing `verify_bundle.py`. You can also clone the repository with Git.
+[Download the code ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip) in a browser, extract it, and open the directory containing `verify_bundle.py`. You can also clone the repository with Git.
 
 ```bash
-git clone https://github.com/naiyisiji/P123-Transfer.git
-cd P123-Transfer
+git clone https://github.com/naiyisiji/CARLA-Driving-School.git
+cd CARLA-Driving-School
 ```
 
 ### 2. Download, verify, and join the archive parts
@@ -152,11 +152,11 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-In the [release assets](https://github.com/naiyisiji/P123-Transfer/releases/tag/transfer-20261121-023504), download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` into the parts directory. You can also download all parts with GitHub CLI. If the CLI asks you to sign in, run `gh auth login` first.
+In the [release assets](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504), download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` into the parts directory. You can also download all parts with GitHub CLI. If the CLI asks you to sign in, run `gh auth login` first.
 
 ```bash
 gh release download transfer-20261121-023504 \
-  --repo naiyisiji/P123-Transfer \
+  --repo naiyisiji/CARLA-Driving-School \
   --pattern 'artifacts-rootfs.tar.gz.part-*' \
   --dir "$PARTS_DIR" --skip-existing
 ```
