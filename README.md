@@ -6,15 +6,14 @@
 
 仓库提供 CARLA 驾驶学校 P01–P04 的 Docker 部署脚本、依赖清单、Miniforge 安装器和 Python wheels。CARLA 0.9.16、场景源码和已 Cook 的资源随 [Release `transfer-20261121-023504`](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) 的 10 个分卷交付。
 
-这是私有仓库。访问仓库、下载代码 ZIP 或获取 Release 资产，都需要登录有访问权限的 GitHub 账号。受邀协作者须先接受邀请。
+这是公开仓库。访客可以直接访问仓库、下载代码 ZIP 和 Release 资产。
 
 ### 1. 下载部署代码
 
-登录 GitHub 后，在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用 GitHub CLI 登录同一个账号并克隆仓库。
+在浏览器中[下载代码 ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip)，解压后进入包含 `verify_bundle.py` 的目录。也可以使用 Git 克隆仓库。
 
 ```bash
-gh auth login --hostname github.com --git-protocol https
-gh repo clone naiyisiji/CARLA-Driving-School
+git clone https://github.com/naiyisiji/CARLA-Driving-School.git
 cd CARLA-Driving-School
 ```
 
@@ -27,7 +26,7 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-登录 GitHub 后，在 [Release 的 Assets 区](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。若尚未在 CLI 中登录，请先执行第 1 步中的登录命令。
+在 [Release 的 Assets 区](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) 下载 `artifacts-rootfs.tar.gz.part-000` 到 `artifacts-rootfs.tar.gz.part-009`，放进这个分卷目录。也可以用 GitHub CLI 下载全部分卷。如果 CLI 提示登录，先运行 `gh auth login`。
 
 ```bash
 gh release download transfer-20261121-023504 \
@@ -137,15 +136,14 @@ bash collect-results.sh p123-client "$HOME/P123_results"
 
 This repository provides the Docker deployment scripts, dependency manifests, Miniforge installer, and Python wheels for CARLA Driving School P01–P04. The 10 assets in [Release `transfer-20261121-023504`](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) contain CARLA 0.9.16, the scenario source, and cooked assets.
 
-This is a private repository. Sign in to a GitHub account with access to view the repository, download the code ZIP, or retrieve release assets. Invited collaborators must first accept their invitation.
+This is a public repository. Visitors can browse the repository and download the code ZIP and release assets directly.
 
 ### 1. Download the deployment code
 
-Sign in to GitHub in a browser, [download the code ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip), and open the extracted directory containing `verify_bundle.py`. You can also sign in to the same account with GitHub CLI and clone the repository.
+[Download the code ZIP](https://github.com/naiyisiji/CARLA-Driving-School/archive/refs/heads/main.zip) in a browser, extract it, and open the directory containing `verify_bundle.py`. You can also clone the repository with Git.
 
 ```bash
-gh auth login --hostname github.com --git-protocol https
-gh repo clone naiyisiji/CARLA-Driving-School
+git clone https://github.com/naiyisiji/CARLA-Driving-School.git
 cd CARLA-Driving-School
 ```
 
@@ -158,7 +156,7 @@ PARTS_DIR="$(dirname "$PWD")/P123-Transfer-parts"
 mkdir -p "$PARTS_DIR"
 ```
 
-After signing in to GitHub, download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` from the [release assets](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) into the parts directory. You can also download all parts with GitHub CLI. If you have yet to sign in through the CLI, use the login command in step 1 first.
+Download `artifacts-rootfs.tar.gz.part-000` through `artifacts-rootfs.tar.gz.part-009` from the [release assets](https://github.com/naiyisiji/CARLA-Driving-School/releases/tag/transfer-20261121-023504) into the parts directory. You can also download all parts with GitHub CLI. If the CLI prompts you to sign in, run `gh auth login` first.
 
 ```bash
 gh release download transfer-20261121-023504 \
